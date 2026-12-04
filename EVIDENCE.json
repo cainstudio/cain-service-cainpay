@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.product.evidence.v1",
+ "repository": "cain-service-cainpay",
+ "component": "cainpay",
+ "description": "CAIN Pay: metered payments for governed machine actions",
+ "recorded_at": "2026-12-04T12:18:08.514546Z",
+ "command": "python3 -m pytest -q cain-microservices/cainpay",
+ "exit_code": 0,
+ "python": "3.14.4",
+ "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+ "summary": "============================== 14 passed in 1.89s ==============================",
+ "evidence_sha256": "d17de1dabedadadd06966db3a667d56883ed710257cdd0ffa6a003fd254972fe",
+ "source_withheld": true,
+ "limits": [
+  "Test transcript, not a production assessment.",
+  "Engine source withheld under the IP rule.",
+  "No external attestation.",
+  "Constructed tests; not customer data."
+ ]
+}
